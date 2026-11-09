@@ -920,8 +920,8 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
   <li><span class="news-date">2026.01</span>🎉 My first-author paper <em>EgoNight: Towards Egocentric Vision Understanding at Night with a Challenging Benchmark</em> has been accepted to <strong>ICLR 2026</strong>!</li>
   <li><span class="news-date">2025.09</span>🎉 Our paper <em>StateSpaceDiffuser: Bringing Long Context to Diffusion World Models</em> has been accepted to <strong>NeurIPS 2025</strong>!</li>
   <li><span class="news-date">2025.04</span>I joined <strong>INSAIT</strong> as a Researcher, supervised by <a href="https://insait.ai/prof-luc-van-gool/">Prof. Luc Van Gool</a> and <a href="https://insait.ai/dr-danda-paudel/">Dr. Danda Paudel</a>!</li>
-  <li><span class="news-date">2024.10</span>🎉 My first-author paper <em>RISE-SDF: a Relightable Information-Shared Signed Distance Field for Glossy Object Inverse Rendering</em> has been accepted to <strong>3DV 2025</strong>!</li>
-  <li><span class="news-date">2023.10</span>🎉 My first-author paper <em>CoARF: Controllable 3D Artistic Style Transfer for Radiance Fields</em> has been accepted to <strong>3DV 2024</strong>!</li>
+  <li><span class="news-date">2024.10</span>🎉 My first-author paper <a href="https://dehezhang2.github.io/RISE-SDF/"><em>RISE-SDF: a Relightable Information-Shared Signed Distance Field for Glossy Object Inverse Rendering</em></a> has been accepted to <strong>3DV 2025</strong>!</li>
+  <li><span class="news-date">2023.10</span>🎉 My first-author paper <a href="https://studios.disneyresearch.com/2024/03/18/coarf-controllable-3d-artistic-style-transfer-for-radiance-fields/"><em>CoARF: Controllable 3D Artistic Style Transfer for Radiance Fields</em></a> has been accepted to <strong>3DV 2024</strong>!</li>
 </ul>
 </div>
 
@@ -1031,7 +1031,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
       </script>
     </td>
     <td valign="top" width="60%">
-      <div class="paper-title">RISE-SDF: a Relightable Information-Shared Signed Distance Field for Glossy Object Inverse Rendering<span class="venue tdv">3DV 2025</span></div>
+      <div class="paper-title"><a href="https://dehezhang2.github.io/RISE-SDF/">RISE-SDF: a Relightable Information-Shared Signed Distance Field for Glossy Object Inverse Rendering</a><span class="venue tdv">3DV 2025</span></div>
       <div class="paper-authors">
         <strong>Deheng Zhang*</strong>,
         <a href="https://github.com/ccetaw">Jingyu Wang*</a>,
@@ -1044,6 +1044,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
       <div class="paper-links">
         <a href="https://www.arxiv.org/pdf/2409.20140">Paper</a>
         <a href="https://dehezhang2.github.io/RISE-SDF/">Project</a>
+        <a href="https://dehezhang2.github.io/RISE-SDF/talk.html">Slides</a>
         <a href="https://github.com/dehezhang2/RISE-SDF">Code</a>
         <a href="https://drive.google.com/drive/folders/1991eNN5-bMWK7aEHf99VU_iGZsH6FnAc">Dataset</a>
       </div>
@@ -1070,7 +1071,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
       </script>
     </td>
     <td valign="top" width="60%">
-      <div class="paper-title">CoARF: Controllable 3D Artistic Style Transfer for Radiance Fields<span class="venue tdv">3DV 2024</span></div>
+      <div class="paper-title"><a href="https://studios.disneyresearch.com/2024/03/18/coarf-controllable-3d-artistic-style-transfer-for-radiance-fields/">CoARF: Controllable 3D Artistic Style Transfer for Radiance Fields</a><span class="venue tdv">3DV 2024</span></div>
       <div class="paper-authors">
         <strong>Deheng Zhang</strong>,
         <a href="https://cfernandezlab.github.io/">Clara Fernández Labrador</a>,
@@ -1591,7 +1592,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
         <div class="experience-desc">Master thesis on inverse rendering and relighting of glossy objects, building a relightable signed-distance-field representation.</div>
         <ul>
           <li><strong>Supervisors:</strong> <a href="https://vlg.inf.ethz.ch/team/Prof-Dr-Siyu-Tang.html">Prof. Siyu Tang</a>, <a href="https://vlg.inf.ethz.ch/team/Dr-Sergey-Prokudin.html">Dr. Sergey Prokudin</a>.</li>
-          <li><strong>Outcome:</strong> RISE-SDF, accepted to 3DV 2025; thesis grade 6.00 / 6.00.</li>
+          <li><strong>Outcome:</strong> <a href="https://dehezhang2.github.io/RISE-SDF/">RISE-SDF</a>, accepted to 3DV 2025; thesis grade 6.00 / 6.00.</li>
         </ul>
       </div>
     </div>
@@ -1614,7 +1615,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
         <div class="experience-desc">Developed CoARF — a controllable 3D artistic style-transfer method for radiance fields using segmentation masks and a semantic-aware nearest-neighbor matching algorithm.</div>
         <ul>
           <li><strong>Supervisors:</strong> <a href="https://cfernandezlab.github.io/">Dr. Clara Fernández Labrador</a>, <a href="https://studios.disneyresearch.com/people/christopher-schroers/">Dr. Christopher Schroers</a>; overseen by <a href="https://inf.ethz.ch/de/personen/person-detail.mgross.html">Prof. Markus Gross</a>.</li>
-          <li><strong>Outcome:</strong> CoARF, accepted to 3DV 2024 (also filed as a patent).</li>
+          <li><strong>Outcome:</strong> <a href="https://studios.disneyresearch.com/2024/03/18/coarf-controllable-3d-artistic-style-transfer-for-radiance-fields/">CoARF</a>, accepted to 3DV 2024 (also filed as a patent).</li>
         </ul>
       </div>
     </div>
@@ -1684,7 +1685,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
         <div class="experience-desc">Master thesis on inverse rendering and relighting of glossy objects, building a relightable signed-distance-field representation.</div>
         <ul>
           <li><strong>Supervisors:</strong> Prof. Siyu Tang, Dr. Sergey Prokudin.</li>
-          <li><strong>Outcome:</strong> RISE-SDF, accepted to 3DV 2025; thesis grade 6.00 / 6.00.</li>
+          <li><strong>Outcome:</strong> <a href="https://dehezhang2.github.io/RISE-SDF/">RISE-SDF</a>, accepted to 3DV 2025; thesis grade 6.00 / 6.00.</li>
         </ul>
       </div>
     </div>
@@ -1707,7 +1708,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
         <div class="experience-desc">Developed CoARF — a controllable 3D artistic style-transfer method for radiance fields using segmentation masks and a semantic-aware nearest-neighbor matching algorithm.</div>
         <ul>
           <li><strong>Supervisors:</strong> Dr. Clara Fernández Labrador, Dr. Christopher Schroers; overseen by Prof. Markus Gross.</li>
-          <li><strong>Outcome:</strong> CoARF, accepted to 3DV 2024 (also filed as a patent).</li>
+          <li><strong>Outcome:</strong> <a href="https://studios.disneyresearch.com/2024/03/18/coarf-controllable-3d-artistic-style-transfer-for-radiance-fields/">CoARF</a>, accepted to 3DV 2024 (also filed as a patent).</li>
         </ul>
       </div>
     </div>
