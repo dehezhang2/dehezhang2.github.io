@@ -911,7 +911,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
 <div class="talk-embed">
   <iframe src="/intro.html?embed" title="Deheng Zhang: introduction slides" allow="fullscreen" loading="lazy"></iframe>
 </div>
-<p class="talk-caption">Background, two first-author projects, StateSpaceDiffuser, and where I want to take world models next. Click the right side of a slide or press → to advance, ← to go back; <b>L</b> switches between English and Chinese, <b>F</b> goes full screen, <b>O</b> lists the slides. <a href="/intro.html" target="_blank" rel="noopener">Open the slides in a new tab ↗</a></p>
+<p class="talk-caption">My research interests, Gaussian splatting rendering (ConeGaussian) and simulation data for long-tail video understanding (EgoNight). Click the right side of a slide or press → to advance, ← to go back; <b>L</b> switches between English and Chinese, <b>F</b> goes full screen, <b>O</b> lists the slides. <a href="/intro.html" target="_blank" rel="noopener">Open the slides in a new tab ↗</a></p>
 
 <h2 id="news" class="section-heading">News</h2>
 <div class="news-list">
