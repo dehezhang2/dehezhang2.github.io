@@ -1323,12 +1323,14 @@ const fmt1=v=>v.toFixed(1), sgn=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1)
 const GAP={
   syn:{label:'EgoNight-Synthetic',t:['Object','Text','Spatial','Scene','Navi','Count','NonC','Overall'],d:[33.0,33.6,35.1,26.2,14.3,20.6,20.1,25.5],n:[13.4,24.6,23.2,20.2,12.1,15.8,16.4,17.4]},
   sof:{label:'EgoNight-Sofia',t:['Object','Text','Spatial','Scene','Navi','Count','Action','Overall'],d:[29.5,28.4,32.3,19.3,21.4,22.3,26.5,25.5],n:[14.0,16.3,27.3,18.5,18.5,19.1,17.4,19.2]}};
+/* @sec egn */
 const CLIPS={
   cathedral:{label:'<span class="en">Cathedral</span><span class="zh">大教堂</span>',src:'images/intro/Sofia_dn.mp4',poster:'images/intro/Sofia_dn.jpg',crop:[.125,.875]},
   grocery:{label:'<span class="en">Grocery</span><span class="zh">超市</span>',src:'images/intro/grocery_dn.mp4',poster:'images/intro/grocery_dn.jpg',crop:[.125,.875]},
   syn1:{label:'<span class="en">Simulated</span><span class="zh">仿真</span>',src:'images/intro/synthetic1_dn.mp4',poster:'images/intro/synthetic1_dn.jpg',crop:[0,1]},
   syn2:{label:'syn2',src:'images/intro/synthetic2_dn.mp4',poster:'images/intro/synthetic2_dn.jpg',crop:[0,1]},
   syn3:{label:'syn3',src:'images/intro/synthetic3_dn.mp4',poster:'images/intro/synthetic3_dn.jpg',crop:[0,1]}};
+/* @endsec */
 /* ---------------- day / night wipe ---------------- */
 function Wipe(wrap){
   wrap.innerHTML='<canvas></canvas><video muted loop playsinline preload="none"></video><span class="tag d">DAY</span><span class="tag n">NIGHT</span><div class="bar"></div>'+
@@ -1427,9 +1429,9 @@ function toggleFs(){try{if(document.fullscreenElement)document.exitFullscreen();
 $('#b-fs').addEventListener('click',toggleFs);
 document.addEventListener('fullscreenchange',()=>setTimeout(fit,50));
 function buildToc(){const ol=$('#toc-list');ol.innerHTML='';slides.forEach((s,i)=>{const li=document.createElement('li');const b=document.createElement('button');b.type='button';if(s.dataset.bk)b.className='bk';b.innerHTML=`<span class="n">${String(i+1).padStart(2,'0')}</span><span>${LANG==='zh'?s.dataset.tz:s.dataset.te}</span>`;b.addEventListener('click',()=>{toggleToc(false);show(i);});li.appendChild(b);ol.appendChild(li);});}
-const defsOpen=()=>$('#defs').classList.contains('open');
+const defsOpen=()=>!!$('#defs')?.classList.contains('open');
 function openDefs(k){$$('#defs .defs-p').forEach(p=>p.classList.toggle('on',+p.dataset.k===k));const d=$('#defs');d.classList.add('open');d.setAttribute('aria-hidden','false');$('#defs-x').focus();}
-function closeDefs(){const d=$('#defs');if(!d.classList.contains('open'))return;d.classList.remove('open');d.setAttribute('aria-hidden','true');}
+function closeDefs(){const d=$('#defs');if(!d||!d.classList.contains('open'))return;d.classList.remove('open');d.setAttribute('aria-hidden','true');}
 function toggleToc(force){const t=$('#toc');const open=force===undefined?t.hidden:force;t.hidden=!open;if(open){const b=$$('#toc-list button')[cur];b&&b.focus();}}
 $('#b-toc').addEventListener('click',()=>toggleToc());
 buildToc();
@@ -1439,7 +1441,7 @@ $$('.ba').forEach(ba=>{const r=$('input',ba);const set=v=>ba.style.setProperty('
 function sweepBA(ba){if(RM||!ba)return;const r=$('input',ba);
   const seq=[[50,80],[80,22],[22,50]];let i=0;const go=()=>{if(i>=seq.length)return;const [a,b]=seq[i++];tween(700,t=>{const v=lerp(a,b,t);r.value=v;ba.style.setProperty('--x',v+'%');},go);};go();}
 $$('input[type=range]').forEach(r=>r.addEventListener('pointerup',()=>setTimeout(()=>r.blur(),0)));
-$('#zo-gt').addEventListener('click',e=>{const b=e.currentTarget;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);$('#ba-zo').classList.toggle('show-gt',on);});
+$('#zo-gt')?.addEventListener('click',e=>{const b=e.currentTarget;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);$('#ba-zo').classList.toggle('show-gt',on);});
 
 /* ================= hooks ported from the ConeGaussian talk ================= */
 hooks.pixel=(()=>{
