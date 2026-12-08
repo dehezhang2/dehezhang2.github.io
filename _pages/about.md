@@ -254,6 +254,7 @@ span.highlight { background-color: #ffffd0; }
 .venue.cvpr     { background: #1b7e3a; }
 .venue.aacl     { background: #2563a8; }
 .venue.icra     { background: #c2410c; }
+.venue.aaai     { background: #be185d; }
 .venue.submission { background: #64748b; }
 .venue.course   { background: #6c757d; }
 .venue.thesis   { background: #495057; }
@@ -916,6 +917,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
 <h2 id="news" class="section-heading">News</h2>
 <div class="news-list">
 <ul>
+  <li><span class="news-date">2026.12</span>🎉 My first-author paper <a href="https://insait-institute.github.io/ConeGaussian/"><em>ConeGaussian: Anti-Aliased Gaussian Ray-Tracing for Generic Central Cameras</em></a> has been accepted to <strong>AAAI 2027</strong>!</li>
   <li><span class="news-date">2026.10</span>🎉 Our paper <a href="https://insait-institute.github.io/Empathy-not-Scapegoat/"><em>Empathy Is Not the Scapegoat for Declines in Factuality and Reliability</em></a> has been accepted to <strong>AACL 2026</strong> as an <strong>oral</strong> presentation!</li>
   <li><span class="news-date">2026.01</span>🎉 My first-author paper <em>EgoNight: Towards Egocentric Vision Understanding at Night with a Challenging Benchmark</em> has been accepted to <strong>ICLR 2026</strong>!</li>
   <li><span class="news-date">2025.09</span>🎉 Our paper <em>StateSpaceDiffuser: Bringing Long Context to Diffusion World Models</em> has been accepted to <strong>NeurIPS 2025</strong>!</li>
@@ -925,7 +927,47 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
 </ul>
 </div>
 
-<h2 id="publications" class="section-heading">Publications</h2>
+<h2 id="publications" class="section-heading">Selected Publications</h2>
+
+<div class="paper-card">
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
+  <tr onmouseout="conegaussian_stop()" onmouseover="conegaussian_start()">
+    <td width="40%">
+      <div class="one">
+        <div class="two" id="conegaussian_shape">
+          <img src="/images/projects/conegaussian.gif" width="100%">
+        </div>
+        <img src="/images/projects/conegaussian.png" width="100%">
+      </div>
+      <script type="text/javascript">
+        function conegaussian_start() { document.getElementById('conegaussian_shape').style.opacity = "1"; }
+        function conegaussian_stop()  { document.getElementById('conegaussian_shape').style.opacity = "0"; }
+        conegaussian_stop();
+      </script>
+    </td>
+    <td valign="top" width="60%">
+      <div class="paper-title">ConeGaussian: Anti-Aliased Gaussian Ray-Tracing for Generic Central Cameras<span class="venue aaai">AAAI 2027</span></div>
+      <div class="paper-authors">
+        <strong>Deheng Zhang*</strong>,
+        <a href="https://insait.ai/letian-shi/">Letian Shi*</a>,
+        <a href="https://runyiyang.github.io/">Runyi Yang</a>,
+        <a href="https://lizzd.github.io/">Zhendong Li</a>,
+        <a href="https://insait.ai/lei-sun/">Lei Sun</a>,
+        <a href="https://www.kanzhi.tech/about">Kanzhi Wu</a>,
+        <a href="https://ajadchhatkuli.github.io/">Ajad Chhatkuli</a>,
+        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>,
+        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>
+      </div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2609.13397">Paper</a>
+        <a href="https://insait-institute.github.io/ConeGaussian/">Project</a>
+        <a href="https://github.com/insait-institute/ConeGaussian">Code</a>
+      </div>
+      <div class="paper-tldr">Anti-aliasing for Gaussian ray tracing that builds an anisotropic pixel footprint from the camera's own neighbouring rays, so one filter serves pinhole and strongly distorted fisheye cameras and transfers across ray-based renderers.</div>
+    </td>
+  </tr>
+</table>
+</div>
 
 <div class="paper-card">
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
@@ -1176,39 +1218,42 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
 
 <div class="paper-card">
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
-  <tr onmouseout="conegaussian_stop()" onmouseover="conegaussian_start()">
+  <tr>
     <td width="40%">
-      <div class="one">
-        <div class="two" id="conegaussian_shape">
-          <img src="/images/projects/conegaussian.gif" width="100%">
-        </div>
-        <img src="/images/projects/conegaussian.png" width="100%">
-      </div>
-      <script type="text/javascript">
-        function conegaussian_start() { document.getElementById('conegaussian_shape').style.opacity = "1"; }
-        function conegaussian_stop()  { document.getElementById('conegaussian_shape').style.opacity = "0"; }
-        conegaussian_stop();
-      </script>
+      <img src="/images/projects/twe.png" width="100%" alt="Thinking with Spatial Evidence teaser" style="border-radius:8px;">
     </td>
     <td valign="top" width="60%">
-      <div class="paper-title">ConeGaussian: Anti-Aliased Gaussian Ray-Tracing for Generic Central Cameras<span class="venue submission">In Submission</span></div>
+      <div class="paper-title">Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding<span class="venue submission">In Submission</span></div>
       <div class="paper-authors">
-        <strong>Deheng Zhang*</strong>,
-        <a href="https://insait.ai/letian-shi/">Letian Shi*</a>,
+        <strong>Deheng Zhang</strong> et al.
+      </div>
+      <div class="paper-tldr">Video spatial question answering in two stages: the VLM first grounds the objects the question asks about as frame-wise oriented 3D boxes, fused across views with estimated camera poses, and then answers from the video together with this 3D evidence, instead of leaning on answer-only supervision and dataset bias.</div>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div class="paper-card">
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
+  <tr>
+    <td width="40%">
+      <img src="/images/projects/ecolgs.png" width="100%" alt="EcoLGS teaser" style="border-radius:8px;">
+    </td>
+    <td valign="top" width="60%">
+      <div class="paper-title"><a href="https://arxiv.org/abs/2612.03828">EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding</a><span class="venue submission">In Submission</span></div>
+      <div class="paper-authors">
+        <a href="https://insait.ai/mengjiao-ma/">Mengjiao Ma</a>,
+        <strong>Deheng Zhang</strong>,
+        <a href="https://scholar.google.com/citations?user=KRQ3cJwAAAAJ&amp;hl=zh-CN">Xiaoye Wang</a>,
         <a href="https://runyiyang.github.io/">Runyi Yang</a>,
-        <a href="https://lizzd.github.io/">Zhendong Li</a>,
         <a href="https://insait.ai/lei-sun/">Lei Sun</a>,
-        <a href="https://www.kanzhi.tech/about">Kanzhi Wu</a>,
-        <a href="https://ajadchhatkuli.github.io/">Ajad Chhatkuli</a>,
-        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>,
-        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>
+        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>,
+        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>
       </div>
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2609.13397">Paper</a>
-        <a href="https://insait-institute.github.io/ConeGaussian/">Project</a>
-        <a href="https://github.com/insait-institute/ConeGaussian">Code</a>
+        <a href="https://arxiv.org/abs/2612.03828">Paper</a>
       </div>
-      <div class="paper-tldr">Anti-aliasing for Gaussian ray tracing that builds an anisotropic pixel footprint from the camera's own neighbouring rays, so one filter serves pinhole and strongly distorted fisheye cameras and transfers across ray-based renderers.</div>
+      <div class="paper-tldr">Language Gaussian Splatting under a tight Gaussian budget: a dense scene is turned into a sparse semantic field through importance sampling, position-fixed RGB refinement and training-free feature lifting, keeping open-vocabulary accuracy at a fraction of the Gaussians.</div>
     </td>
   </tr>
 </table>
@@ -1277,6 +1322,66 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
         <a href="https://arxiv.org/abs/2609.11616">Paper</a>
       </div>
       <div class="paper-tldr">Open-vocabulary language fields for street-scale Gaussian scenes, where view-conditioned child Gaussians are not identifiable across views: semantics are owned instead by persistent anchors and decoder slots, matching full-slot accuracy on KITTI-360, vKITTI2 and Waymo at a fraction of the feature storage.</div>
+    </td>
+  </tr>
+</table>
+</div>
+
+<h2 id="other-publications" class="section-heading">Other Publications</h2>
+
+<div class="paper-card">
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
+  <tr>
+    <td width="40%">
+      <img src="/images/projects/gaussiandit.png" width="100%" alt="GaussianDiT teaser" style="border-radius:8px;">
+    </td>
+    <td valign="top" width="60%">
+      <div class="paper-title"><a href="https://gaussiandit.github.io/">GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion</a><span class="venue submission">In Submission</span></div>
+      <div class="paper-authors">
+        <a href="https://runyiyang.github.io/">Runyi Yang</a>,
+        <a href="https://insait.ai/mengjiao-ma/">Mengjiao Ma</a>,
+        <a href="https://insait.ai/letian-shi/">Letian Shi</a>,
+        <strong>Deheng Zhang</strong>,
+        <a href="https://www.kanzhi.tech/about">Kanzhi Wu</a>,
+        <a href="https://insait.ai/lei-sun/">Lei Sun</a>,
+        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>,
+        <a href="https://ajadchhatkuli.github.io/">Ajad Chhatkuli</a>,
+        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>
+      </div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.02454">Paper</a>
+        <a href="https://gaussiandit.github.io/">Project</a>
+        <a href="https://github.com/RunyiYang/GaussianDiT">Code</a>
+        <a href="https://youtu.be/bdCAz1tl5cI">Video</a>
+      </div>
+      <div class="paper-tldr">Fast diffusion-based generation of indoor 3D Gaussian scenes: a hierarchical VAE encodes a scene into a compact spatial latent grid and a single flow Transformer generates it, far faster than autoregressive scene generation.</div>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div class="paper-card">
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
+  <tr>
+    <td width="40%">
+      <img src="/images/projects/plansimart.png" width="100%" alt="PlanSimArt teaser" style="border-radius:8px;">
+    </td>
+    <td valign="top" width="60%">
+      <div class="paper-title"><a href="https://arxiv.org/abs/2612.06124">PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation</a><span class="venue submission">In Submission</span></div>
+      <div class="paper-authors">
+        <a href="https://scholar.google.com/citations?user=KRQ3cJwAAAAJ&amp;hl=zh-CN">Xiaoye Wang</a>,
+        <a href="https://y9miao.github.io/">Yang Miao</a>,
+        <a href="https://runyiyang.github.io/">Runyi Yang</a>,
+        <a href="https://insait.ai/letian-shi/">Letian Shi</a>,
+        <strong>Deheng Zhang</strong>,
+        <a href="https://insait.ai/lei-sun/">Lei Sun</a>,
+        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>,
+        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>
+      </div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.06124">Paper</a>
+      </div>
+      <div class="paper-tldr">Plan first, then generate: a multimodal LLM predicts a coarse structural plan of an articulated object from a single image, and whole-object geometry is decoded under that plan, giving simulation-ready assets exportable to URDF and MJCF.</div>
     </td>
   </tr>
 </table>
@@ -1719,8 +1824,8 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
 
 <h2 id="services" class="section-heading">Academic Services</h2>
 <ul class="services-list">
-  <li><strong>Conference Reviewer</strong> · ICML 2026 <span class="role-tag">Gold Reviewer</span> · NeurIPS 2026 · CVPR 2026</li>
-  <li><strong>Journal Reviewer</strong> · Transactions on Machine Learning Research (TMLR) · IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</li>
+  <li><strong>Conference Reviewer</strong> · ICML 2026 <span class="role-tag">Gold Reviewer</span> · NeurIPS 2026 · CVPR 2026 · Eurographics 2027</li>
+  <li><strong>Journal Reviewer</strong> · Transactions on Machine Learning Research (TMLR) · IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) · IEEE Signal Processing Letters (SPL)</li>
 </ul>
 
 <h2 id="visitors" class="section-heading">Visitor Map</h2>
