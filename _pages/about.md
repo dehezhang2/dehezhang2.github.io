@@ -892,6 +892,22 @@ span.highlight { background-color: #ffffd0; }
   display: block;
 }
 .talk-caption { font-size: 0.85em; color: #777; margin: 0 0 1.2em; }
+.more-pubs-toggle { text-align: center; margin: 0.6em 0 1.4em; }
+.more-pubs-toggle button {
+  padding: 6px 20px;
+  border: 1px solid #d0d0d0;
+  border-radius: 18px;
+  background: #fff;
+  font: inherit;
+  font-size: 0.9em;
+  font-weight: 600;
+  color: #2462c4;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.more-pubs-toggle button:hover,
+.more-pubs-toggle button:focus-visible { background: #2462c4; color: #fff; border-color: #2462c4; }
+#more-publications[hidden] { display: none; }
 </style>
 
 I am a Researcher at [INSAIT](https://insait.ai/), working with [Prof. Luc Van Gool](https://insait.ai/prof-luc-van-gool/) and [Dr. Danda Paudel](https://insait.ai/dr-danda-paudel/). I received my MSc from [ETH Zürich](https://ethz.ch/de.html), where I conducted 3D Vision and Graphics research at [Disney Research \| Studios Zürich](https://studios.disneyresearch.com/) (with [Prof. Markus Gross](https://inf.ethz.ch/de/personen/person-detail.mgross.html)) and at [VLG](https://vlg.inf.ethz.ch/index.html) (with [Prof. Siyu Tang](https://vlg.inf.ethz.ch/team/Prof-Dr-Siyu-Tang.html)). I obtained my Bachelor's degree from [City University of Hong Kong](https://www.cityu.edu.hk/).
@@ -1015,49 +1031,6 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
 
 <div class="paper-card">
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
-  <tr onmouseout="egospot_stop()" onmouseover="egospot_start()">
-    <td width="40%">
-      <div class="one egospot-media">
-        <div class="two" id="egospot_shape">
-          <video muted autoplay loop playsinline>
-            <source src="/images/projects/holospot.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-        <img src="/images/projects/holospot.png" alt="EgoSpot teaser">
-      </div>
-      <script type="text/javascript">
-        function egospot_start() { document.getElementById('egospot_shape').style.opacity = "1"; }
-        function egospot_stop()  { document.getElementById('egospot_shape').style.opacity = "0"; }
-        egospot_stop();
-      </script>
-    </td>
-    <td valign="top" width="60%">
-      <div class="paper-title"><a href="https://ganlinzhang.xyz/Holo-Spot-Page/">EgoSpot: Accessible Robot Control via Egocentric Multimodal Signals</a><span class="venue icra">ICRA Workshop 2026</span></div>
-      <div class="paper-authors">
-        <a href="https://ganlinzhang.xyz/">Ganlin Zhang*</a>,
-        <strong>Deheng Zhang*</strong>,
-        <a href="https://www.linkedin.com/in/longteng-duan-566640205/">Longteng Duan*</a>,
-        <a href="https://github.com/guo-han">Guo Han*</a>,
-        <a href="https://yuqianfu.com/">Yuqian Fu</a>,
-        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>,
-        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>,
-        <a href="https://www.linkedin.com/in/eric-vollenweider-1b4b1616a/">Eric Vollenweider</a>
-        <em>(* equal contribution)</em>
-      </div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2306.02393">Paper</a>
-        <a href="https://ganlinzhang.xyz/Holo-Spot-Page/">Project</a>
-        <a href="https://github.com/dehezhang2/holo-spot">Code</a>
-      </div>
-      <div class="paper-tldr">A mixed-reality system on HoloLens&nbsp;2 that enables users to control the Boston Dynamics Spot robot through egocentric multimodal signals — gaze, gesture, and voice — making robot teleoperation more accessible and intuitive.</div>
-    </td>
-  </tr>
-</table>
-</div>
-
-<div class="paper-card">
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
   <tr onmouseout="risesdf_stop()" onmouseover="risesdf_start()">
     <td width="40%">
       <div class="one">
@@ -1124,6 +1097,75 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
         <a href="https://studios.disneyresearch.com/2024/03/18/coarf-controllable-3d-artistic-style-transfer-for-radiance-fields/">Project</a>
       </div>
       <div class="paper-tldr">A novel algorithm for controllable 3D scene stylization that enables style transfer for specified objects, compositional 3D style transfer, and semantic-aware style transfer via segmentation masks and label-dependent losses.</div>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div class="paper-card">
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
+  <tr>
+    <td width="40%">
+      <img src="/images/projects/twe.png" width="100%" alt="Thinking with Spatial Evidence teaser" style="border-radius:8px;">
+    </td>
+    <td valign="top" width="60%">
+      <div class="paper-title">Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding<span class="venue submission">In Submission</span></div>
+      <div class="paper-authors">
+        <strong>Deheng Zhang</strong>,
+        <a href="https://insait.ai/letian-shi/">Letian Shi</a>,
+        Sayan Deb Sarkar,
+        <a href="https://runyiyang.github.io/">Runyi Yang</a>,
+        <a href="https://yuqianfu.com/">Yuqian Fu</a>,
+        <a href="https://insait.ai/lei-sun/">Lei Sun</a>,
+        <a href="https://www.kanzhi.tech/about">Kanzhi Wu</a>,
+        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>,
+        <a href="https://ajadchhatkuli.github.io/">Ajad Chhatkuli</a>,
+        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>
+      </div>
+      <div class="paper-tldr">Video spatial question answering in two stages: the VLM first grounds the objects the question asks about as frame-wise oriented 3D boxes, fused across views with estimated camera poses, and then answers from the video together with this 3D evidence, instead of leaning on answer-only supervision and dataset bias.</div>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div class="paper-card">
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
+  <tr onmouseout="egospot_stop()" onmouseover="egospot_start()">
+    <td width="40%">
+      <div class="one egospot-media">
+        <div class="two" id="egospot_shape">
+          <video muted autoplay loop playsinline>
+            <source src="/images/projects/holospot.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <img src="/images/projects/holospot.png" alt="EgoSpot teaser">
+      </div>
+      <script type="text/javascript">
+        function egospot_start() { document.getElementById('egospot_shape').style.opacity = "1"; }
+        function egospot_stop()  { document.getElementById('egospot_shape').style.opacity = "0"; }
+        egospot_stop();
+      </script>
+    </td>
+    <td valign="top" width="60%">
+      <div class="paper-title"><a href="https://ganlinzhang.xyz/Holo-Spot-Page/">EgoSpot: Accessible Robot Control via Egocentric Multimodal Signals</a><span class="venue icra">ICRA Workshop 2026</span></div>
+      <div class="paper-authors">
+        <a href="https://ganlinzhang.xyz/">Ganlin Zhang*</a>,
+        <strong>Deheng Zhang*</strong>,
+        <a href="https://www.linkedin.com/in/longteng-duan-566640205/">Longteng Duan*</a>,
+        <a href="https://github.com/guo-han">Guo Han*</a>,
+        <a href="https://yuqianfu.com/">Yuqian Fu</a>,
+        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>,
+        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>,
+        <a href="https://www.linkedin.com/in/eric-vollenweider-1b4b1616a/">Eric Vollenweider</a>
+        <em>(* equal contribution)</em>
+      </div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2306.02393">Paper</a>
+        <a href="https://ganlinzhang.xyz/Holo-Spot-Page/">Project</a>
+        <a href="https://github.com/dehezhang2/holo-spot">Code</a>
+      </div>
+      <div class="paper-tldr">A mixed-reality system on HoloLens&nbsp;2 that enables users to control the Boston Dynamics Spot robot through egocentric multimodal signals — gaze, gesture, and voice — making robot teleoperation more accessible and intuitive.</div>
     </td>
   </tr>
 </table>
@@ -1216,23 +1258,11 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
 </table>
 </div>
 
-<div class="paper-card">
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
-  <tr>
-    <td width="40%">
-      <img src="/images/projects/twe.png" width="100%" alt="Thinking with Spatial Evidence teaser" style="border-radius:8px;">
-    </td>
-    <td valign="top" width="60%">
-      <div class="paper-title">Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding<span class="venue submission">In Submission</span></div>
-      <div class="paper-authors">
-        <strong>Deheng Zhang</strong> et al.
-      </div>
-      <div class="paper-tldr">Video spatial question answering in two stages: the VLM first grounds the objects the question asks about as frame-wise oriented 3D boxes, fused across views with estimated camera poses, and then answers from the video together with this 3D evidence, instead of leaning on answer-only supervision and dataset bias.</div>
-    </td>
-  </tr>
-</table>
+<div class="more-pubs-toggle">
+  <button type="button" id="more-pubs-btn" aria-expanded="false" aria-controls="more-publications" data-count="7">More Publications (7) <span aria-hidden="true">&#9662;</span></button>
 </div>
 
+<div id="more-publications" hidden>
 <div class="paper-card">
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
   <tr>
@@ -1326,8 +1356,6 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
   </tr>
 </table>
 </div>
-
-<h2 id="other-publications" class="section-heading">Other Publications</h2>
 
 <div class="paper-card">
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
@@ -1457,6 +1485,29 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
   </tr>
 </table>
 </div>
+
+</div>
+
+<script type="text/javascript">
+(function () {
+  var btn = document.getElementById('more-pubs-btn');
+  var box = document.getElementById('more-publications');
+  if (!btn || !box) return;
+  function set(open) {
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.innerHTML = (open ? 'Fewer Publications <span aria-hidden="true">&#9652;</span>'
+                          : 'More Publications (' + btn.getAttribute('data-count') + ') <span aria-hidden="true">&#9662;</span>');
+  }
+  btn.addEventListener('click', function () { set(box.hidden); });
+  function fromHash() {
+    var h = location.hash;
+    if (h === '#more-publications' || h === '#other-publications') { set(true); box.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>
 
 <h2 id="projects" class="section-heading">Selected Projects</h2>
 <p style="color:#888;font-size:0.85em;margin:-0.6em 0 0.6em;">Auto-scrolls horizontally · hover to pause and explore.</p>
