@@ -118,6 +118,13 @@ body, .page, .page__content, .author__name, .author__bio,
   -webkit-transition: opacity .25s ease-in-out;
 }
 
+/* Teaser and hover animation with different aspect ratios: the box takes
+   the animation's aspect (set inline) and the static image is fitted inside. */
+.fit-media { width: 100%; background: #fff; border-radius: 8px; overflow: hidden; }
+.fit-media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; z-index: 1; }
+.fit-media > .two { inset: 0; z-index: 2; }
+.fit-media > .two img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
 /* EgoSpot: PNG is 3:2 but the video is 16:9 — lock the box to the
    video's aspect and letterbox the PNG with vertical padding so the
    static and hover states line up perfectly. */
@@ -1031,9 +1038,19 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
 
 <div class="paper-card">
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
-  <tr>
+  <tr onmouseout="twe_stop()" onmouseover="twe_start()">
     <td width="40%">
-      <img src="/images/projects/twe.png" width="100%" alt="Thinking with Spatial Evidence teaser" style="border-radius:8px;">
+      <div class="one fit-media" style="aspect-ratio: 5 / 2;">
+        <div class="two" id="twe_shape">
+          <img src="/images/projects/twe.gif" alt="Per-frame 3D boxes placed in the scene with camera poses and fused">
+        </div>
+        <img src="/images/projects/twe.png" alt="Thinking with Spatial Evidence teaser">
+      </div>
+      <script type="text/javascript">
+        function twe_start() { document.getElementById('twe_shape').style.opacity = "1"; }
+        function twe_stop()  { document.getElementById('twe_shape').style.opacity = "0"; }
+        twe_stop();
+      </script>
     </td>
     <td valign="top" width="60%">
       <div class="paper-title"><a href="https://insait-institute.github.io/EvidenceThinker/">Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding</a><span class="venue submission">In Submission</span></div>
