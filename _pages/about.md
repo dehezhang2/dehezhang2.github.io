@@ -1031,6 +1031,35 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
 
 <div class="paper-card">
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
+  <tr>
+    <td width="40%">
+      <img src="/images/projects/twe.png" width="100%" alt="Thinking with Spatial Evidence teaser" style="border-radius:8px;">
+    </td>
+    <td valign="top" width="60%">
+      <div class="paper-title"><a href="https://insait-institute.github.io/EvidenceThinker/">Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding</a><span class="venue submission">In Submission</span></div>
+      <div class="paper-authors">
+        <strong>Deheng Zhang</strong>,
+        <a href="https://insait.ai/letian-shi/">Letian Shi</a>,
+        <a href="https://sayands.github.io/">Sayan Deb Sarkar</a>,
+        <a href="https://runyiyang.github.io/">Runyi Yang</a>,
+        <a href="https://yuqianfu.com/">Yuqian Fu</a>,
+        <a href="https://insait.ai/lei-sun/">Lei Sun</a>,
+        <a href="https://www.kanzhi.tech/about">Kanzhi Wu</a>,
+        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>,
+        <a href="https://ajadchhatkuli.github.io/">Ajad Chhatkuli</a>,
+        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>
+      </div>
+      <div class="paper-links">
+        <a href="https://insait-institute.github.io/EvidenceThinker/">Project</a>
+      </div>
+      <div class="paper-tldr">Video spatial question answering in two stages: the VLM first grounds the objects the question asks about as frame-wise oriented 3D boxes, fused across views with estimated camera poses, and then answers from the video together with this 3D evidence, instead of leaning on answer-only supervision and dataset bias.</div>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div class="paper-card">
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
   <tr onmouseout="risesdf_stop()" onmouseover="risesdf_start()">
     <td width="40%">
       <div class="one">
@@ -1097,32 +1126,6 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
         <a href="https://studios.disneyresearch.com/2024/03/18/coarf-controllable-3d-artistic-style-transfer-for-radiance-fields/">Project</a>
       </div>
       <div class="paper-tldr">A novel algorithm for controllable 3D scene stylization that enables style transfer for specified objects, compositional 3D style transfer, and semantic-aware style transfer via segmentation masks and label-dependent losses.</div>
-    </td>
-  </tr>
-</table>
-</div>
-
-<div class="paper-card">
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="14">
-  <tr>
-    <td width="40%">
-      <img src="/images/projects/twe.png" width="100%" alt="Thinking with Spatial Evidence teaser" style="border-radius:8px;">
-    </td>
-    <td valign="top" width="60%">
-      <div class="paper-title">Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding<span class="venue submission">In Submission</span></div>
-      <div class="paper-authors">
-        <strong>Deheng Zhang</strong>,
-        <a href="https://insait.ai/letian-shi/">Letian Shi</a>,
-        <a href="https://sayands.github.io/">Sayan Deb Sarkar</a>,
-        <a href="https://runyiyang.github.io/">Runyi Yang</a>,
-        <a href="https://yuqianfu.com/">Yuqian Fu</a>,
-        <a href="https://insait.ai/lei-sun/">Lei Sun</a>,
-        <a href="https://www.kanzhi.tech/about">Kanzhi Wu</a>,
-        <a href="https://insait.ai/prof-luc-van-gool/">Luc Van Gool</a>,
-        <a href="https://ajadchhatkuli.github.io/">Ajad Chhatkuli</a>,
-        <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>
-      </div>
-      <div class="paper-tldr">Video spatial question answering in two stages: the VLM first grounds the objects the question asks about as frame-wise oriented 3D boxes, fused across views with estimated camera poses, and then answers from the video together with this 3D evidence, instead of leaning on answer-only supervision and dataset bias.</div>
     </td>
   </tr>
 </table>
