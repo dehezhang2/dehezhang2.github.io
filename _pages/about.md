@@ -1113,7 +1113,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
       <div class="paper-authors">
         <strong>Deheng Zhang</strong>,
         <a href="https://insait.ai/letian-shi/">Letian Shi</a>,
-        Sayan Deb Sarkar,
+        <a href="https://sayands.github.io/">Sayan Deb Sarkar</a>,
         <a href="https://runyiyang.github.io/">Runyi Yang</a>,
         <a href="https://yuqianfu.com/">Yuqian Fu</a>,
         <a href="https://insait.ai/lei-sun/">Lei Sun</a>,
@@ -1270,7 +1270,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
       <img src="/images/projects/ecolgs.png" width="100%" alt="EcoLGS teaser" style="border-radius:8px;">
     </td>
     <td valign="top" width="60%">
-      <div class="paper-title"><a href="https://arxiv.org/abs/2612.03828">EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding</a><span class="venue submission">In Submission</span></div>
+      <div class="paper-title"><a href="https://eco-lgs.github.io/">EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding</a><span class="venue submission">In Submission</span></div>
       <div class="paper-authors">
         <a href="https://insait.ai/mengjiao-ma/">Mengjiao Ma</a>,
         <strong>Deheng Zhang</strong>,
@@ -1282,6 +1282,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
       </div>
       <div class="paper-links">
         <a href="https://arxiv.org/abs/2612.03828">Paper</a>
+        <a href="https://eco-lgs.github.io/">Project</a>
       </div>
       <div class="paper-tldr">Language Gaussian Splatting under a tight Gaussian budget: a dense scene is turned into a sparse semantic field through importance sampling, position-fixed RGB refinement and training-free feature lifting, keeping open-vocabulary accuracy at a fraction of the Gaussians.</div>
     </td>
