@@ -1067,6 +1067,7 @@ Outside research, I enjoy [Rendering](https://dehezhang2.github.io/Kombu/), [Pho
         <a href="https://insait.ai/dr-danda-paudel/">Danda Pani Paudel</a>
       </div>
       <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.17323">Paper</a>
         <a href="https://insait-institute.github.io/EvidenceThinker/">Project</a>
       </div>
       <div class="paper-tldr">Video spatial question answering in two stages: the VLM first grounds the objects the question asks about as frame-wise oriented 3D boxes, fused across views with estimated camera poses, and then answers from the video together with this 3D evidence, instead of leaning on answer-only supervision and dataset bias.</div>
